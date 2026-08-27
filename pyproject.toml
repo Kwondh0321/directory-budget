@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "directory-budget"
 version = "0.1.0"
-description = "Check directory byte and file-count budgets"
+description = "디렉터리의 전체 바이트와 파일 수 예산을 검사"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -25,3 +25,7 @@ directory-budget = "directory_budget:main"
 
 [tool.setuptools]
 py-modules = ["directory_budget"]
+
+[project.urls]
+Source = "https://github.com/Kwondh0321/directory-budget"
+Issues = "https://github.com/Kwondh0321/directory-budget/issues"
