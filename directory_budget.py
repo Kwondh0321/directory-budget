@@ -1,4 +1,4 @@
-"""Check directory byte and file-count budgets."""
+"""디렉터리의 전체 바이트와 파일 수 예산을 검사. / Check directory byte and file-count budgets."""
 
 import argparse
 from pathlib import Path
