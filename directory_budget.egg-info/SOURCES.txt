@@ -1,0 +1,10 @@
+LICENSE
+README.md
+directory_budget.py
+pyproject.toml
+directory_budget.egg-info/PKG-INFO
+directory_budget.egg-info/SOURCES.txt
+directory_budget.egg-info/dependency_links.txt
+directory_budget.egg-info/entry_points.txt
+directory_budget.egg-info/top_level.txt
+tests/test_directory_budget.py

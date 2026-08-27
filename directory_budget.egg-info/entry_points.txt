@@ -1,0 +1,2 @@
+[console_scripts]
+directory-budget = directory_budget:main
